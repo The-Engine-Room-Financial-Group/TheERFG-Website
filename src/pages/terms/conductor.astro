@@ -1,0 +1,88 @@
+---
+import LegalLayout from '../../layouts/LegalLayout.astro';
+
+// Terms of use for Conductor (Engine Room Conductor in Teams), the assistant of
+// The Engine Room platform. It is the Teams app's terms link: the engine-room
+// repo's teams-app/manifest.template.json, whose build script
+// (scripts/ops/build-teams-app.mjs) accepts only this URL. The app's own
+// app.theerfg.com/terms redirects here. Wording approved by Zack on 11/29/2026
+// (engine-room PR #991). Section 03 states the Approve rule as the code enforces
+// it: write tools need Approve, a new schedule needs its confirm card, and only
+// the person's own Conductor settings (memory; pausing, resuming or deleting
+// their schedules) change at once.
+const updated = 'November 29, 2026';
+---
+
+<LegalLayout
+  title="Terms of Use — Conductor | The Engine Room Financial Group"
+  description="Terms of use for The Engine Room platform and its assistant in Microsoft Teams, Conductor."
+  eyebrow="Legal &middot; Conductor"
+  heading="Terms of Use — Conductor"
+  intro="These terms cover The Engine Room platform and its assistant, Conductor (Engine Room Conductor in Teams)."
+  updated={updated}
+  contactEmail="privacy@TheERFG.com"
+>
+  <section>
+    <div class="legal-callout">
+      <p>
+        These terms cover <strong>The Engine Room</strong> platform and
+        <strong>Conductor</strong>. They are not the terms of ERFG&rsquo;s text
+        message appointment reminder service &mdash; those are at
+        <a href="/terms">theerfg.com/terms</a>.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="legal-num">01</span>Who May Use It</h2>
+    <p>
+      The platform and Conductor are for internal use by authorized staff of The
+      Engine Room Financial Group and its companies only.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="legal-num">02</span>Check Every Answer</h2>
+    <p>
+      Conductor&rsquo;s answers come from an AI model and can be wrong. Check an
+      answer against its source before you rely on it.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="legal-num">03</span>You Approve What It Creates</h2>
+    <p>
+      Conductor changes no company data on its own. A vendor request or task it
+      proposes is saved only when you select Approve on that exact action, and a
+      new scheduled question starts only when you confirm it. What it remembers
+      about you, and pausing, resuming or deleting your own scheduled questions,
+      change as soon as you ask.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="legal-num">04</span>During the Pilot</h2>
+    <p>
+      Don&rsquo;t type patient, resident or employee details into a chat with
+      Conductor.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="legal-num">05</span>Access</h2>
+    <p>Access to the platform or to Conductor can be removed at any time.</p>
+  </section>
+
+  <section>
+    <h2><span class="legal-num">06</span>Privacy</h2>
+    <p>
+      What the platform and Conductor collect, and who processes it, is at
+      <a href="/privacy/conductor/">theerfg.com/privacy/conductor</a>.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="legal-num">07</span>Questions</h2>
+    <p>Contact your Engine Room administrator.</p>
+  </section>
+</LegalLayout>
