@@ -1,0 +1,107 @@
+---
+import LegalLayout from '../../layouts/LegalLayout.astro';
+
+// Privacy page for Conductor (Engine Room Conductor in Teams), the assistant of
+// The Engine Room platform. It is the Teams app's privacy link: the engine-room
+// repo's teams-app/manifest.template.json, whose build script
+// (scripts/ops/build-teams-app.mjs) accepts only this URL. The app's own
+// app.theerfg.com/privacy redirects here. Based on the wording Zack approved on
+// 11/29/2026 (engine-room PR #991), corrected on 11/30/2026 after review to match
+// the code, with his OK. Keep it true to how Conductor handles data, and change
+// it here whenever that changes.
+const updated = 'November 30, 2026';
+---
+
+<LegalLayout
+  title="Privacy Policy — Conductor | The Engine Room Financial Group"
+  description="What Conductor, the assistant of The Engine Room platform in Microsoft Teams, collects, and who processes it."
+  eyebrow="Legal &middot; Conductor"
+  heading="Privacy Policy — Conductor"
+  intro="What Conductor, the assistant of The Engine Room platform in Microsoft Teams, collects, and who processes it."
+  updated={updated}
+  contactEmail="privacy@TheERFG.com"
+>
+  <section>
+    <div class="legal-callout">
+      <p>
+        This page covers <strong>Conductor</strong>, the assistant of The
+        Engine Room platform. It does not cover ERFG&rsquo;s text message
+        appointment reminder programs &mdash; those are covered by our
+        <a href="/privacy">general privacy policy</a>.
+      </p>
+    </div>
+    <p>
+      The Engine Room is an internal platform for staff of The Engine Room
+      Financial Group and its companies. Conductor (Engine Room Conductor in
+      Teams) is its assistant in Microsoft Teams. This page says what
+      Conductor collects, and who processes it.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="legal-num">01</span>What Conductor Collects</h2>
+    <ul>
+      <li>Your account identity: the Microsoft work account you sign in with.</li>
+      <li>
+        The questions you ask Conductor, and what it uses to answer them: the
+        Engine Room figures it reads for you (only what you are allowed to see,
+        such as AR aging, occupancy or jobs totals), its memory notes about you, and the
+        wording of your scheduled questions. These are sent to the AI model to
+        write an answer. The chat itself stays in Teams.
+      </li>
+      <li>
+        A short memory for each person, so Conductor can keep context between
+        chats. It is erased once it is 90 days old, or when your account is
+        closed.
+      </li>
+      <li>
+        The title of each task Conductor proposes, and the wording of each
+        scheduled question it drafts for you, including ones you cancel or
+        later delete. These are kept as normal Engine Room records, with no
+        90-day limit.
+      </li>
+      <li>
+        Logs that hold ids, counts, timings and fixed status words. Logs never
+        hold message text or people&rsquo;s names.
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="legal-num">02</span>Who Processes It</h2>
+    <ul>
+      <li>
+        Microsoft: Azure, which hosts the platform and its database; Microsoft
+        Teams; and Azure AI Bot Service, which relays Teams messages to the
+        platform. On the way to the platform, Teams messages pass through Azure
+        AI Bot Service, a global Microsoft relay with no US-only option.
+      </li>
+      <li>
+        Anthropic, as the operator of Claude, the AI model behind Conductor.
+        Claude is Hosted on Azure, US Data Zone.
+      </li>
+      <li>
+        Anthropic keeps prompts and answers for up to 30 days (stored on Azure in
+        this setup), or up to 2 years if its safety systems flag them. It also
+        keeps non-content data, such as safety scores, ids and usage, on its own
+        systems.
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="legal-num">03</span>Terms of Use</h2>
+    <p>
+      The terms for the platform and Conductor are at
+      <a href="/terms/conductor/">theerfg.com/terms/conductor</a>.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="legal-num">04</span>Questions</h2>
+    <p>
+      To ask a question about this page or your data, contact your Engine Room
+      administrator.
+    </p>
+  </section>
+</LegalLayout>
