@@ -5,12 +5,13 @@ import LegalLayout from '../../layouts/LegalLayout.astro';
 // The Engine Room platform. It is the Teams app's terms link: the engine-room
 // repo's teams-app/manifest.template.json, whose build script
 // (scripts/ops/build-teams-app.mjs) accepts only this URL. The app's own
-// app.theerfg.com/terms redirects here. Wording approved by Zack on 11/29/2026
-// (engine-room PR #991). Section 03 states the Approve rule as the code enforces
+// app.theerfg.com/terms redirects here. Based on the wording Zack approved on
+// 11/29/2026 (engine-room PR #991), corrected on 11/30/2026 after review to match
+// the code, with his OK. Section 03 states the Approve rule as the code enforces
 // it: write tools need Approve, a new schedule needs its confirm card, and only
 // the person's own Conductor settings (memory; pausing, resuming or deleting
 // their schedules) change at once.
-const updated = 'November 29, 2026';
+const updated = 'November 30, 2026';
 ---
 
 <LegalLayout
@@ -53,7 +54,7 @@ const updated = 'November 29, 2026';
     <h2><span class="legal-num">03</span>You Approve What It Creates</h2>
     <p>
       Conductor changes no company data on its own. A vendor request or task it
-      proposes is saved only when you select Approve on that exact action, and a
+      proposes is created only when you select Approve on that exact action, and a
       new scheduled question starts only when you confirm it. What it remembers
       about you, and pausing, resuming or deleting your own scheduled questions,
       change as soon as you ask.

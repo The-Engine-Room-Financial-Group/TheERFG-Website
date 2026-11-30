@@ -5,10 +5,11 @@ import LegalLayout from '../../layouts/LegalLayout.astro';
 // The Engine Room platform. It is the Teams app's privacy link: the engine-room
 // repo's teams-app/manifest.template.json, whose build script
 // (scripts/ops/build-teams-app.mjs) accepts only this URL. The app's own
-// app.theerfg.com/privacy redirects here. Wording approved by Zack on 11/29/2026
-// (engine-room PR #991). Keep it true to how Conductor handles data, and change
+// app.theerfg.com/privacy redirects here. Based on the wording Zack approved on
+// 11/29/2026 (engine-room PR #991), corrected on 11/30/2026 after review to match
+// the code, with his OK. Keep it true to how Conductor handles data, and change
 // it here whenever that changes.
-const updated = 'November 29, 2026';
+const updated = 'November 30, 2026';
 ---
 
 <LegalLayout
@@ -44,7 +45,7 @@ const updated = 'November 29, 2026';
       <li>
         The questions you ask Conductor, and what it uses to answer them: the
         Engine Room figures it reads for you (only what you are allowed to see,
-        such as cash, AR or P&amp;L totals), its memory notes about you, and the
+        such as AR aging, occupancy or jobs totals), its memory notes about you, and the
         wording of your scheduled questions. These are sent to the AI model to
         write an answer. The chat itself stays in Teams.
       </li>
