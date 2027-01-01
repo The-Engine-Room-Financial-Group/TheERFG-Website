@@ -1,0 +1,142 @@
+---
+import LegalLayout from '../../layouts/LegalLayout.astro';
+
+// Privacy page for Engine Room Vault, the staff password vault, and its browser
+// extension. It is the privacy link on the extension's Chrome Web Store page, and
+// it must match the "Privacy practices" answers given there. How the vault is set
+// up: engine-room repo, docs/modules/passwords/. Keep it true to how the vault
+// handles data, and change it here whenever that changes.
+const updated = 'January 1, 2027';
+---
+
+<LegalLayout
+  title="Privacy Policy — Engine Room Vault | The Engine Room Financial Group"
+  description="What Engine Room Vault, the staff password vault and its browser extension, stores, who can read it, and who processes it."
+  eyebrow="Legal &middot; Engine Room Vault"
+  heading="Privacy Policy — Engine Room Vault"
+  intro="What Engine Room Vault, the staff password vault and its browser extension, stores, who can read it, and who processes it."
+  updated={updated}
+  contactEmail="privacy@TheERFG.com"
+>
+  <section>
+    <div class="legal-callout">
+      <p>
+        This page covers <strong>Engine Room Vault</strong>: the website
+        vault.theerfg.com and the Engine Room Vault browser extension. Our other
+        services are covered by our <a href="/privacy/">general privacy policy</a>.
+      </p>
+    </div>
+    <p>
+      Engine Room Vault is a password manager for staff of The Engine Room
+      Financial Group and its companies. It is for work logins only, and only
+      people we invite can use it. It is based on open-source software from
+      Bitwarden and Vaultwarden. It is not made, endorsed or supported by
+      Bitwarden Inc.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="legal-num">01</span>What It Stores</h2>
+    <ul>
+      <li>
+        Your account: your name and work email address from your Microsoft work
+        account.
+      </li>
+      <li>
+        What you save in it: usernames, passwords, website addresses, notes, and
+        any card or identity details you choose to add.
+      </li>
+      <li>
+        Activity records: for example sign-ins, and when a login is added, viewed
+        or changed, with the time, the type of device and the internet (IP)
+        address.
+      </li>
+      <li>Technical logs of the service, which can include IP addresses.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="legal-num">02</span>How It Is Protected and Who Can Read It</h2>
+    <ul>
+      <li>
+        What you save is encrypted on your device before it is sent to the vault.
+        The vault receives the passwords, usernames and notes only in encrypted
+        form. Your master password itself is never sent to us.
+      </li>
+      <li>
+        Logins that belong to the company can be read by the people they are
+        shared with, and by the company&rsquo;s vault administrators where their
+        role allows it, for example when someone leaves.
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="legal-num">03</span>What the Browser Extension Does on Websites</h2>
+    <ul>
+      <li>
+        It looks at the pages you open to find sign-in and other forms, so it can
+        offer to fill them in or to save a new login. This happens in your
+        browser. We do not receive your browsing history or the content of the
+        pages.
+      </li>
+      <li>
+        It fills in a form only with what you saved, and it sends a login to the
+        vault only when you save it.
+      </li>
+      <li>
+        To show website icons, the vault is told the website names of your saved
+        logins, and fetches the icons from those websites.
+      </li>
+      <li>
+        If you ask it to check whether a password was exposed in a known breach,
+        it sends the first five characters of a scrambled form (a hash) of that
+        password to the Have I Been Pwned service, never the password.
+      </li>
+      <li>
+        It may download public lists, such as known phishing sites and form-filling
+        rules, from Bitwarden. Nothing you saved is sent with those requests.
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="legal-num">04</span>How We Use It</h2>
+    <p>
+      We use this information only to run the vault, keep it secure and give staff
+      their work logins. We do not sell it, use it for advertising, use it to
+      judge anyone&rsquo;s credit, or share it for any purpose other than running
+      the vault.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="legal-num">05</span>Who Processes It</h2>
+    <p>
+      Microsoft: its Azure cloud hosts the vault and its backups, and your
+      Microsoft work account signs you in.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="legal-num">06</span>How Long We Keep It</h2>
+    <ul>
+      <li>What you save: until you or an administrator deletes it.</li>
+      <li>
+        Backups, in which the saved items stay encrypted: the newest 30 are kept.
+        A deleted item can remain in them until they are replaced.
+      </li>
+      <li>Activity records: up to six years.</li>
+      <li>Technical logs: 30 days.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="legal-num">07</span>Questions</h2>
+    <p>
+      To ask a question about this page, or to ask for your data to be corrected
+      or deleted, contact your Engine Room administrator or write to the address
+      below.
+    </p>
+  </section>
+</LegalLayout>
